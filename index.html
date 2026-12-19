@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="robots" content="noindex,nofollow">
+<title>Naše cesty</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+
+<header id="top">
+  <h1>Naše cesty</h1>
+  <p>Mami, tohle je náš rok 💛</p>
+</header>
+
+<button id="proj" aria-label="Přepnout globus a plochou mapu">Plochá mapa</button>
+
+<div id="years" aria-label="Legenda: barva podle roku"></div>
+
+<nav id="timeline" aria-label="Časová osa"></nav>
+
+<section id="sheet" aria-hidden="true">
+  <div class="grab"></div>
+  <button id="close" aria-label="Zavřít">×</button>
+  <h2 id="s-title"></h2>
+  <p class="meta"><span id="s-place"></span> · <span id="s-date"></span></p>
+  <div id="gallery"></div>
+  <p id="s-note"></p>
+</section>
+
+<div id="lightbox" hidden><button id="lb-close" aria-label="Zavřít">×</button><img alt=""></div>
+
+<script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+<script src="trips.js"></script>
+<script src="mapstyle.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
